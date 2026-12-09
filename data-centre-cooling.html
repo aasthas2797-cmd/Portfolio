@@ -22,6 +22,19 @@ h2,h3{font-weight:400;line-height:1.16}h2{font-size:clamp(30px,3.4vw,46px);lette
 .load-hero{margin:12px 0}.load-hero strong{display:block;font-size:clamp(2.6rem,5vw,4.25rem);line-height:1.15;color:#1f4a37}.meter{height:5px;background:#cbd9cc;border-radius:8px;overflow:hidden;margin:7px 0}.meter i{display:block;height:100%;background:#356f51}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{min-width:0;padding:10px;border:1px solid #cad6c9;border-radius:8px;background:#f8faf5}.metric span{display:block;font-size:.79rem;color:var(--body)}.metric strong{display:block;font-size:clamp(1.2rem,2.4vw,1.9rem);line-height:1.2;margin:.2rem 0}.outcome{margin-top:12px;padding:12px 14px;border-left:3px solid #4a795a;background:#f8faf5;font-size:.9rem;border-radius:4px}.outcome p{margin:.3rem 0 0}.timely{margin-top:38px;background:#efece3;border-color:#68836b}.timely p:not(.eyebrow){margin-bottom:0}
 .content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,52px);margin:36px 0}.content h3{margin:16px 0 6px}.verification-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}.verification article{padding:14px;background:#fffdf9;border:1px solid var(--line);border-radius:10px}.verification article p{margin-bottom:0}.sources{margin-top:38px;scroll-margin-top:20px}.sources details{border-top:1px solid var(--line);padding:10px 0}.sources summary{cursor:pointer;font-weight:650}.sources ol{list-style:decimal;padding-left:1.5rem}.sources li{margin:.45rem 0;scroll-margin-top:1rem;overflow-wrap:anywhere}.source-ref{font-size:.68em;vertical-align:super;margin-left:.12em}.model-table{width:100%;border-collapse:collapse;font-size:.87rem;table-layout:fixed}.model-table td,.model-table th{border-bottom:1px solid var(--line);padding:5px;text-align:left;overflow-wrap:anywhere}.model-table caption{text-align:left;font-weight:650;margin-bottom:6px}.cooling-wrap footer{border-top:1px solid var(--line);padding:16px 0 30px;margin-top:18px;color:var(--body);font-size:.84rem}
 @media(max-width:760px){.lab-layout,.content,.verification-grid{grid-template-columns:1fr}.cooling-hero .case-title{margin-bottom:20px}.content{gap:18px}}
+
+.content>section{padding:clamp(19px,3vw,30px);border:1px solid #dfdacf;border-radius:14px;background:#fffaf0}
+.content>section+section{background:#e7efe6;border-color:#cbdccf}
+.content h2{color:#204c37}
+.cooling-insight{margin:23px 0 0;padding:15px 16px;border-left:4px solid #a66c38;border-radius:5px 10px 10px 5px;background:#f4e6d1}
+.cooling-insight h3{color:#61411f;margin:0 0 7px;font-size:clamp(1.25rem,2vw,1.6rem)}
+.cooling-insight p{margin:0}
+.verification article{border-top:3px solid #50795c}
+.verification article:nth-child(2){border-top-color:#a66c38;background:#fff9ec}
+.verification article:nth-child(3){border-top-color:#577d69;background:#eef3eb}
+.sources details{border:1px solid #d6e0d5;background:#edf2ea;border-radius:8px;padding:10px 14px;margin-top:8px}
+.sources details[open]{background:#fffdf9}
+.sources summary{color:#234e39}
 </style>
 </head>
 <body>
@@ -88,8 +101,10 @@ h2,h3{font-weight:400;line-height:1.16}h2{font-size:clamp(30px,3.4vw,46px);lette
 <h2 id="case-title">What changed in Arizona</h2>
 <p>Project Blue originally proposed an 18-mile pipeline to bring treated wastewater to the site for cooling. Tucson ended negotiations on the proposal in August 2025.<sup class="source-ref"><a href="#county" aria-label="Source 3">[3]</a></sup> <sup class="source-ref"><a href="#council" aria-label="Source 4">[4]</a></sup></p>
 <p>The developer later chose a design that uses air to remove heat from a closed loop. It went on to buy the site in unincorporated Pima County. The calculator above explores a fictional site and lets you test what happens when reclaimed water is limited.<sup class="source-ref"><a href="#design-change" aria-label="Source 5">[5]</a></sup> <sup class="source-ref"><a href="#progress" aria-label="Source 6">[6]</a></sup></p>
-<h3>What the cooling choice changes</h3>
+<aside class="cooling-insight" aria-labelledby="cooling-insight-title">
+<h3 id="cooling-insight-title">What the cooling choice changes</h3>
 <p>Google announced air cooling for its Mesa facility and later announced broader water stewardship commitments. For a particular site, I’d want to know how much water the chosen design uses on the hottest days and how much electricity it needs at the same time.<sup class="source-ref"><a href="#mesa" aria-label="Source 7">[7]</a></sup> <sup class="source-ref"><a href="#stewardship" aria-label="Source 8">[8]</a></sup> <sup class="source-ref"><a href="#doe" aria-label="Source 9">[9]</a></sup> <sup class="source-ref"><a href="#doe-water" aria-label="Source 10">[10]</a></sup></p>
+</aside>
 </section>
 <section aria-labelledby="take-title">
 <p class="eyebrow">My assessment</p>
@@ -114,7 +129,7 @@ h2,h3{font-weight:400;line-height:1.16}h2{font-size:clamp(30px,3.4vw,46px);lette
 <table class="model-table"><caption>Illustrative constraints by scenario</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Reclaimed water</th><th scope="col">Potable allowance</th><th scope="col">Power limit</th></tr></thead><tbody><tr><th scope="row">Normal</th><td>100</td><td>40</td><td>125</td></tr><tr><th scope="row">Hot · No drinking water</th><td>60</td><td>0</td><td>105</td></tr><tr><th scope="row">Hot · Limited drinking water</th><td>60</td><td>20</td><td>105</td></tr></tbody></table>
 <p>Worked example: 60 units of load run on reclaimed water, using 60 power units. The remaining 45 power units support 36 dry-cooled units at 1.25 power units each. Total computing load served is 96%. For full load in this example, the design needs 110 power units with the same water supply, or 80 reclaimed-water units with the same 105-unit power cap. These are model thresholds in this scenario.</p>
 </details>
-<details open><summary>Primary sources</summary><ol>
+<details id="primary-sources"><summary>Primary sources</summary><ol>
 <li id="agenda"><a href="https://pima.legistar.com/LegislationDetail.aspx?G=7B470E9E-E35C-4698-8FA6-D778FB28F394&amp;GUID=0AEAAA87-5739-4F1C-8393-C528D9E4A756&amp;ID=8336486&amp;Options=&amp;Search=">Pima County Board of Supervisors · 8 December 2026 agenda item</a> and <a href="https://content.civicplus.com/api/assets/09c35177-7a36-4cce-8d20-0952de5a0b62">3 December staff briefing (PDF)</a> — hearing record and proposed revisions.</li>
 <li id="zoning"><a href="https://www.pima.gov/proposed-text-amendments">Pima County · Proposed Zoning Code amendments</a> — Planning and Zoning Commission recommendation and draft ordinance. <a href="https://www.pima.gov/content/news/county-to-hold-oct-8-virtual-open-house-on-data-centers-zoning-code-changes">October county notice</a> — September moratorium and consultation.</li>
 <li id="county"><a href="https://content.civicplus.com/api/assets/2192e865-fe7e-48f4-8a0c-7c1c8b5cd32c">Pima County · Project Blue update, 17 September 2025</a> — original reclaimed-water line proposal and annexation context.</li>
@@ -220,6 +235,13 @@ function markChanged() {
 form.addEventListener('input', markChanged);
 document.getElementById('backup').addEventListener('change', markChanged);
 feedback.textContent = 'Ready to test. Change a number or choose a different backup, then run the test.';
+</script>
+<script>
+  document.querySelectorAll('.source-ref a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('primary-sources').open = true;
+    });
+  });
 </script>
 </body>
 </html>
