@@ -8,14 +8,14 @@
 <meta property="og:title" content="Data Centre Cooling Under Pressure | Aastha Sharma">
 <meta property="og:description" content="A hot day. A water shortfall. Test three backup plans and see what happens to water use, peak power and computing capacity.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 <style>
 :root{--paper:#f8f6f1;--ink:#1c2420;--body:#4a544f;--green:#2f6a4f;--line:#dedad2;--sage:#e7eee5}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,Arial,sans-serif}
 h1,h2,h3,.brand,.load-hero strong,.metric strong{font-family:"Playfair Display",Georgia,serif}
 h2,h3{font-weight:400;line-height:1.16}h2{font-size:clamp(30px,3.4vw,46px);letter-spacing:-.035em}h3{font-size:1.35rem}a{color:var(--green)}a:hover{text-decoration:underline}:focus-visible{outline:2px solid #9c572b;outline-offset:4px}
 .mast,.cooling-wrap{box-sizing:border-box;max-width:1250px;margin:auto;padding-inline:clamp(24px,5.7vw,90px)}.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:18px}.brand{font-size:1.45rem;color:var(--ink);text-decoration:none}.mast nav a{font-size:.9rem}.skip{position:absolute;left:24px;top:-80px;background:white;padding:.5rem;z-index:5}.skip:focus{top:12px}
-.cooling-hero.case-hero{height:auto;min-height:0}.cooling-hero .case-hero-inner{padding-block:clamp(34px,6vw,84px)}.cooling-hero .case-eyebrow{margin-top:24px}.cooling-hero .case-title{font-size:clamp(39px,6.8vw,90px)}.hero-action{margin-top:24px;display:inline-block}.run-button{background:#1f4a37;color:#fff;border:0;border-radius:8px;padding:.68rem 1rem;font:600 .9rem Inter,Arial,sans-serif;cursor:pointer;text-decoration:none}.run-button:hover{background:#2f6a4f;color:white;text-decoration:none}
+.cooling-hero.case-hero{height:auto;min-height:0}.cooling-hero .case-hero-inner{padding-block:clamp(34px,6vw,84px)}.case-return-links{display:flex;flex-wrap:wrap;column-gap:20px}.case-return-links .back-link:hover{transform:none}.cooling-hero .case-title{font-size:clamp(39px,6.8vw,90px)}.hero-action{margin-top:24px;display:inline-block}.run-button{background:#1f4a37;color:#fff;border:0;border-radius:8px;padding:.68rem 1rem;font:600 .9rem Inter,Arial,sans-serif;cursor:pointer;text-decoration:none}.run-button:hover{background:#2f6a4f;color:white;text-decoration:none}
 .cooling-image{margin:0 0 clamp(28px,5vw,56px)}.cooling-image img{display:block;width:100%;height:clamp(210px,34vw,365px);object-fit:cover;object-position:50% 55%;border-radius:16px}.cooling-image figcaption{font-size:.76rem;color:var(--body);margin-top:5px}
 .lab{scroll-margin-top:20px}.lab-head{max-width:780px;margin-bottom:20px}.eyebrow,.run-label{font-size:.73rem;font-weight:650;text-transform:uppercase;letter-spacing:.12em;color:#315c47;margin:0 0 .6rem}.lab-head p:not(.eyebrow),.content p,.verification p,.timely p:not(.eyebrow),.sources p{color:var(--body);margin:.55rem 0 1rem}
 .lab-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.lab-controls,.lab-results{min-width:0;border:1px solid var(--line);background:#fffdf9;border-radius:14px;padding:clamp(14px,2vw,24px)}.lab-results{background:#e9efe7;border-color:#cdd9cc}.preset-buttons{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}.preset-buttons button{cursor:pointer;background:var(--sage);border:1px solid #aabaac;border-radius:6px;padding:.35rem .5rem;font-size:.78rem;color:#234a37}.preset-buttons button:hover{background:#dbe8d9}.input-group,.options{border:0;margin:0 0 12px;padding:0;min-width:0}.input-group legend,.options legend{font-weight:650;margin-bottom:6px}.input-group label{display:grid;grid-template-columns:minmax(0,1fr) 5rem;align-items:center;gap:8px;margin:6px 0;font-size:.88rem}.input-group input,.options select{min-width:0;width:100%;padding:.5rem;border:1px solid #819987;border-radius:6px;background:white;color:var(--ink);font:inherit}.unit-note,.lab-note{font-size:.83rem;color:var(--body);margin-top:10px}
@@ -37,14 +37,14 @@ h2,h3{font-weight:400;line-height:1.16}h2{font-size:clamp(30px,3.4vw,46px);lette
 .sources summary{color:#234e39}
 </style>
 </head>
-<body>
+<body class="case-body" id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap mast"><a class="brand" href="https://aasthasharma.vercel.app/">Aastha Sharma</a><nav aria-label="Project navigation"><a href="#sources">Sources</a></nav></header>
-<main id="main">
+<nav class="site-nav glass-nav" id="site-nav" aria-label="Main navigation"><div class="nav-shell"><a class="brand font-serif" href="index.html#top">Aastha Sharma</a><div class="nav-links" id="nav-links"><a href="index.html#focus">Focus</a><a href="index.html#projects" class="active">Projects</a><a href="index.html#data">Data</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div><div class="nav-actions"><a aria-label="View CV (opens PDF in a new tab)" class="nav-cv" href="assets/docs/aastha-sharma-cv.pdf" rel="noopener noreferrer" target="_blank">View CV</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button></div></div></nav>
+<main id="main" class="case-main">
 <header class="case-hero cooling-hero" aria-labelledby="title">
   <div class="case-hero-inner">
-    <a class="back-link" href="index.html#projects">← Back to Case Studies</a>
-    <p class="case-eyebrow">Independent analysis · Case Study 02 · Arizona</p>
+    <div class="case-return-links"><a class="back-link" href="index.html#projects">← Back to Case Studies</a><a class="back-link" href="eudr-case-study.html">Open Project 1 · EUDR →</a></div>
+    <div class="case-eyebrow">INDEPENDENT ANALYSIS <span class="eyebrow-dot">·</span> CASE STUDY 02</div>
     <h1 class="case-title font-serif" id="title">Data Centre Cooling<br><em>Under Pressure.</em></h1>
     <p class="case-deck">How much computing can a data centre keep online when reclaimed water runs short on a hot day? Compare three backup plans and see what each one needs in water and power.</p>
     <a class="run-button hero-action" href="#simulator">Open the calculator <span aria-hidden="true">↓</span></a>
