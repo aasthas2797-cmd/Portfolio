@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/dc",
+      "destination": "/data-centre-cooling.html",
+      "permanent": false
+    }
+  ]
+}
