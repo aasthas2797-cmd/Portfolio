@@ -20,4 +20,4 @@ body{color:#1c2420;background:#f8f6f1;font:16px/1.6 system-ui,sans-serif}
 <h1>Download my CV</h1>
 <p>Your PDF should download automatically. If it doesn’t, use the button below.</p>
 <div class="cv-actions"><a class="cv-button" id="save-cv" href="/assets/docs/aastha-sharma-cv.pdf" download="Aastha-Sharma-CV.pdf">Download PDF</a></div>
-</main><script>document.getElementById('save-cv').click();</script></body></html>
+</main><script>if (window.self === window.top) document.getElementById('save-cv').click();</script></body></html>
