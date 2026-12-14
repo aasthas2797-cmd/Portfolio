@@ -1,5 +1,9 @@
 (() => {
   'use strict';
+  document.querySelectorAll('a.nav-cv[href="assets/docs/aastha-sharma-cv.pdf"]').forEach(link => {
+    link.href = '/cv.html';
+    link.setAttribute('aria-label', 'View CV (opens in a new tab)');
+  });
   const nav = document.getElementById('site-nav');
   const menu = document.querySelector('.menu-toggle');
   const navLinks = document.getElementById('nav-links');
