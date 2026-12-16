@@ -18,7 +18,7 @@
 <style>
   #about .about-portrait {
     display: block;
-    width: clamp(10.5rem, 25vw, 13rem);
+    width: clamp(13rem, 20vw, 16.25rem);
     max-width: 100%;
     height: auto;
     margin-top: 1.875rem;
@@ -27,7 +27,10 @@
   }
   @media (max-width: 1023px) {
     #about .about-layout { row-gap: 2rem; }
-    #about .about-portrait { margin-top: 1.375rem; }
+    #about .about-portrait {
+      width: clamp(10.5rem, 42vw, 13rem);
+      margin-top: 1.375rem;
+    }
   }
 </style>
 </head>
